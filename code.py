@@ -1,2 +1,2 @@
-for x in rang(100):
+for x in range(100):
   print("hello world")
